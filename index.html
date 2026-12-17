@@ -3,64 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Janar Sädeme | CV</title>
+  <title>CV</title>
   <link rel="stylesheet" href="style.css?v=2">
   <script src="karussell.js" defer></script>
+  <script src="cv.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>Janar Sädeme</h1>
-    <p>Masinaehituse tudeng</p>
-    <button class="initsiaalid" type="button" aria-label="Näita järgmist pilti">
-      <img src="pildid/js.svg" alt="Janari initsiaalid JS">
-      <!-- Isis França, https://unsplash.com/photos/hsPFuudRg5I -->
-      <img src="pildid/hammasrattad.jpg" alt="Metallist hammasrattad" hidden>
-      <!-- aluminum Zheng ji, https://unsplash.com/photos/sxtClAGwRck -->
-      <img src="pildid/metall.jpg" alt="Metalli töötlemine tööpingil" hidden>
-    </button>
-    <span class="vihje">Klõpsa pildil · <span id="loendur" aria-live="polite">1 / 3</span></span>
-  </header>
+  <p id="olek" role="status">Laadin CV andmeid…</p>
+  <div id="cv" hidden>
+    <header>
+      <h1></h1>
+      <p id="eriala"></p>
+      <button class="initsiaalid" type="button" aria-label="Näita järgmist pilti">
+        <img src="pildid/js.svg" alt="Initsiaalid">
+        <!-- Isis França, https://unsplash.com/photos/hsPFuudRg5I -->
+        <img src="pildid/hammasrattad.jpg" alt="Metallist hammasrattad" hidden>
+        <!-- aluminum Zheng ji, https://unsplash.com/photos/sxtClAGwRck -->
+        <img src="pildid/metall.jpg" alt="Metalli töötlemine tööpingil" hidden>
+      </button>
+      <span class="vihje">Klõpsa pildil · <span id="loendur" aria-live="polite">1 / 3</span></span>
+    </header>
 
-  <main>
-    <section>
-      <h2>Minust</h2>
-      <p>Olen Tallinna Tehnikakõrgkooli masinaehituse eriala tudeng. Tunnen huvi tehnika, mehaanika ja tootearenduse vastu. Soovin arendada oma teadmisi ja praktilisi oskusi inseneeria valdkonnas.</p>
-    </section>
+    <main>
+      <section>
+        <h2>Minust</h2>
+        <p id="minust"></p>
+      </section>
 
-    <section>
-      <h2>Haridus</h2>
-      <ul class="haridus">
-        <li><strong>Tallinna Tehnikakõrgkool</strong>Masinaehitus (2026 – praeguseni)</li>
-        <li><strong>Eesti Maaülikool</strong>2022</li>
-        <li><strong>Rakvere Gümnaasium</strong>Keskharidus (2018–2021)</li>
-        <li><strong>Kunda Ühisgümnaasium</strong>Põhiharidus (2009–2018)</li>
-      </ul>
-    </section>
+      <section>
+        <h2>Haridus</h2>
+        <ul class="haridus"></ul>
+      </section>
 
-    <section>
-      <h2>Töökogemus</h2>
-      <p><strong>Country OÜ (2022 – praeguseni)</strong>Lukksepp, mehaanik, koostaja</p>
-    </section>
+      <section>
+        <h2>Töökogemus</h2>
+        <ul id="tookogemus"></ul>
+      </section>
 
-    <section>
-      <h2>Oskused ja kvalifikatsioonid</h2>
-      <ul class="oskused">
-        <li>Solid Edge – algteadmised</li>
-        <li>Microsoft Office – Word, Excel, PowerPoint</li>
-        <li>Inglise keel – C1</li>
-        <li>Tehniliste jooniste lugemine</li>
-        <li>Mehaanika- ja koostetööd</li>
-      </ul>
-    </section>
-  </main>
+      <section>
+        <h2>Oskused ja kvalifikatsioonid</h2>
+        <ul class="oskused"></ul>
+      </section>
+    </main>
 
-  <footer>
-    <h2>Kontaktandmed</h2>
-    <address>
-      Telefon: +372 XXXXXXXX<br>
-      E-post: sinu@email.ee<br>
-      Asukoht: Eesti
-    </address>
-  </footer>
+    <footer>
+      <h2>Kontaktandmed</h2>
+      <address>
+        Telefon: <span id="telefon"></span><br>
+        E-post: <span id="epost"></span><br>
+        Asukoht: <span id="asukoht"></span>
+      </address>
+    </footer>
+  </div>
 </body>
 </html>
