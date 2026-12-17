@@ -34,16 +34,31 @@ header p {
   height: 188px;
   margin-top: 34px;
   border-radius: 50%;
-  font-size: 60px;
-  font-weight: bold;
-  color: #315f87;
+  padding: 0;
+  border: none;
+  cursor: pointer;
   background: #dfebf5;
-  transition: background-color 0.3s, color 0.3s;
+  transition: background-color 0.3s;
 }
 
-.initsiaalid:hover {
+.initsiaalid img {
+  width: 100%;
+  transition: filter 0.3s;
+}
+
+.initsiaalid:hover, .initsiaalid:focus-visible {
   background: #315f87;
-  color: white;
+}
+
+.initsiaalid:hover img, .initsiaalid:focus-visible img {
+  filter: brightness(0) invert(1);
+}
+
+.vihje {
+  display: block;
+  margin-top: 10px;
+  font-size: 15px;
+  color: #315f87;
 }
 
 main {
@@ -107,7 +122,6 @@ address {
     width: 120px;
     height: 120px;
     margin-top: 24px;
-    font-size: 40px;
   }
 
   h2 {
@@ -126,5 +140,5 @@ address {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .initsiaalid { transition: none; }
+  .initsiaalid, .initsiaalid img { transition: none; }
 }
