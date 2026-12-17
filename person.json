@@ -1,0 +1,44 @@
+{
+  "fName": "Janar",
+  "lName": "Sädeme",
+  "age": 23,
+  "email": "sinu@email.ee",
+  "phone": "+372 XXXXXXXX",
+  "location": "Eesti",
+  "role": "Masinaehituse tudeng",
+  "about": "Olen Tallinna Tehnikakõrgkooli masinaehituse eriala tudeng. Tunnen huvi tehnika, mehaanika ja tootearenduse vastu. Soovin arendada oma teadmisi ja praktilisi oskusi inseneeria valdkonnas.",
+  "education": [
+    {
+      "school": "Tallinna Tehnikakõrgkool",
+      "description": "Masinaehitus (2026 – praeguseni)"
+    },
+    {
+      "school": "Eesti Maaülikool",
+      "description": "2022"
+    },
+    {
+      "school": "Rakvere Gümnaasium",
+      "description": "Keskharidus (2018–2021)"
+    },
+    {
+      "school": "Kunda Ühisgümnaasium",
+      "description": "Põhiharidus (2009–2018)"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Country OÜ",
+      "period": "2022 – praeguseni",
+      "position": "Lukksepp, mehaanik, koostaja"
+    }
+  ],
+  "skills": [
+    "Solid Edge – algteadmised",
+    "Microsoft Office – Word, Excel, PowerPoint",
+    "Tehniliste jooniste lugemine",
+    "Mehaanika- ja koostetööd"
+  ],
+  "languages": [
+    "Inglise keel – C1"
+  ]
+}

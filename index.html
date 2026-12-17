@@ -6,14 +6,14 @@
   <title>CV</title>
   <link rel="stylesheet" href="style.css?v=2">
   <script src="karussell.js" defer></script>
-  <script src="cv.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <p id="olek" role="status">Laadin CV andmeid…</p>
+  <p id="status" role="status">Laadin CV andmeid…</p>
   <div id="cv" hidden>
     <header>
-      <h1></h1>
-      <p id="eriala"></p>
+      <h1><span id="fName"></span> <span id="lName"></span></h1>
+      <p><span id="role"></span> · <span id="age"></span> aastat</p>
       <button class="initsiaalid" type="button" aria-label="Näita järgmist pilti">
         <img src="pildid/js.svg" alt="Initsiaalid">
         <!-- Isis França, https://unsplash.com/photos/hsPFuudRg5I -->
@@ -27,31 +27,31 @@
     <main>
       <section>
         <h2>Minust</h2>
-        <p id="minust"></p>
+        <p id="about"></p>
       </section>
 
       <section>
         <h2>Haridus</h2>
-        <ul class="haridus"></ul>
+        <ul id="education" class="haridus"></ul>
       </section>
 
       <section>
         <h2>Töökogemus</h2>
-        <ul id="tookogemus"></ul>
+        <ul id="experience"></ul>
       </section>
 
       <section>
         <h2>Oskused ja kvalifikatsioonid</h2>
-        <ul class="oskused"></ul>
+        <ul id="skills" class="oskused"></ul>
       </section>
     </main>
 
     <footer>
       <h2>Kontaktandmed</h2>
       <address>
-        Telefon: <span id="telefon"></span><br>
-        E-post: <span id="epost"></span><br>
-        Asukoht: <span id="asukoht"></span>
+        Telefon: <span id="phone"></span><br>
+        E-post: <span id="email"></span><br>
+        Asukoht: <span id="location"></span>
       </address>
     </footer>
   </div>
