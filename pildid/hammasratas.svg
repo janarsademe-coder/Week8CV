@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 188">
+  <g transform="translate(94 94)" fill="#315f87">
+    <g id="paar">
+      <path d="M-12 -40L-9 -58H9L12 -40ZM-12 40L-9 58H9L12 40Z"/>
+    </g>
+    <use href="#paar" transform="rotate(45)"/>
+    <use href="#paar" transform="rotate(90)"/>
+    <use href="#paar" transform="rotate(135)"/>
+    <circle r="33" fill="none" stroke="#315f87" stroke-width="23"/>
+    <circle r="15" fill="none" stroke="#315f87" stroke-width="4"/>
+  </g>
+</svg>
